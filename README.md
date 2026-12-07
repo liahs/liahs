@@ -2,10 +2,28 @@
 
 <img src="assets/banner.png" alt="Shailen Chhetri: indie developer making apps and games" width="100%" />
 
-**Software engineer** building mobile apps and games.
+**Software engineer** building mobile apps, backend services and games.
 Based in Nepal 🇳🇵
 
 </div>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="60%" /></p>
+
+## 💼 Experience
+
+- **Intermediate Mobile Developer, myBlueprint** (current) · work profile: [@shailenchhetri](https://github.com/shailenchhetri)
+- **Sachtech Solution** (2020–2024): shipped 15+ applications, from full-stack web platforms to React Native apps on the App Store and Google Play.
+
+## 🚀 Selected work
+
+- **[Couplay](https://couplay.sindielabs.dev/)**: a game-based dating app. Get to know people through quick games and match on values.
+- **[Focus Delve](https://focusdelve.sindielabs.dev/)**: a free, offline focus timer where finishing a focus run clears the dungeon. No ads, no account.
+- **[S-Indie Labs](https://sindielabs.dev/)**: a collection of my fun projects.
+- **[Glisten Astrology](https://www.glistenastrology.com/)**: freelance astrology consultation platform with Stripe payments and an admin panel.
+
+## 🔨 Currently building
+
+- A video editor in Rust for Android and iOS.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="60%" /></p>
 
