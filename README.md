@@ -11,7 +11,6 @@
 
 | Project | What it is |
 |---|---|
-| **[Robust notification service](https://github.com/liahs/careers-challenge-notifications)** | TypeScript / Node.js service that delivers care alerts through a deliberately flaky push gateway: at-least-once, zero duplicates, per-user ordering, and it survives `kill -9` mid-delivery. |
 | **[Couplay](https://couplay.sindielabs.dev/)** | A game-based dating app. Get to know people through quick games and match on values. |
 | **[Focus Delve](https://focusdelve.sindielabs.dev/)** | A free, offline focus timer where finishing a focus run clears the dungeon. No ads, no account. |
 | **[S-Indie Labs](https://sindielabs.dev/)** | A collection of my fun projects. |
