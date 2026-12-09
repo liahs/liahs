@@ -2,7 +2,7 @@
 
 <p align="center"><sub>📍 Nepal &nbsp;·&nbsp; 📬 <a href="mailto:liahschhetri2@gmail.com">liahschhetri2@gmail.com</a></sub></p>
 
-## ❯ research
+## › research
 
 Interested in robust NLP for real-world, misleading and code-mixed text, scam and spam detection, and responsible AI.
 
@@ -11,12 +11,12 @@ Interested in robust NLP for real-world, misleading and code-mixed text, scam an
 | **[customer-voice-intelligence](https://github.com/liahs/customer-voice-intelligence)** | M.Sc. project. Sentiment classifiers that looked near-perfect in-domain fell to 45–64% accuracy on sarcastic, negated, implicit and Hinglish text. Also topic modelling and statistical analysis in a tested Python pipeline. |
 | **[spam](https://github.com/liahs/spam)** | SMS spam detection web app (Node.js, Naive Bayes). |
 
-## ❯ experience
+## › experience
 
 - **Intermediate Mobile Developer, myBlueprint** (current) · work profile: [@shailenchhetri](https://github.com/shailenchhetri)
 - **Sachtech Solution** (2020–2024): shipped 15+ applications, from full-stack web platforms to React Native apps on the App Store and Google Play.
 
-## ❯ selected_work
+## › selected_work
 
 | Project | What it is |
 |---|---|
@@ -25,14 +25,14 @@ Interested in robust NLP for real-world, misleading and code-mixed text, scam an
 | **[S-Indie Labs](https://sindielabs.dev/)** | A collection of my fun projects. |
 | **[Glisten Astrology](https://www.glistenastrology.com/)** | Freelance astrology consultation platform with Stripe payments and an admin panel. |
 
-## ❯ currently_building
+## › currently_building
 
 ```text
 video editor · Rust · Android & iOS
 food scan · multimodal LLMs (Claude, Gemini) · Expo / React Native
 ```
 
-## ❯ stack
+## › stack
 
 ![React Native](https://img.shields.io/badge/React_Native-161b22?style=flat-square&logo=react&logoColor=3fb950)
 ![Expo](https://img.shields.io/badge/Expo-161b22?style=flat-square&logo=expo&logoColor=3fb950)
