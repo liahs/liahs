@@ -29,6 +29,7 @@ M.Sc. Data Science, Chandigarh University (expected Jan 2027). Interested in rob
 
 ```text
 video editor · Rust · Android & iOS
+food scan · multimodal LLMs (Claude, Gemini) · Expo / React Native
 ```
 
 ## ❯ stack
