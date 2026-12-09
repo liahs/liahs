@@ -4,7 +4,7 @@
 
 ## ❯ research
 
-M.Sc. Data Science, Chandigarh University (expected Jan 2027). Interested in robust NLP for real-world, misleading and code-mixed text, scam and spam detection, and responsible AI.
+Interested in robust NLP for real-world, misleading and code-mixed text, scam and spam detection, and responsible AI.
 
 | Project | What it shows |
 |---|---|
