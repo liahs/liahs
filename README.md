@@ -2,6 +2,15 @@
 
 <p align="center"><sub>📍 Nepal &nbsp;·&nbsp; 📬 <a href="mailto:liahschhetri2@gmail.com">liahschhetri2@gmail.com</a></sub></p>
 
+## ❯ research
+
+M.Sc. Data Science, Chandigarh University (expected Jan 2027). Interested in robust NLP for real-world, misleading and code-mixed text, scam and spam detection, and responsible AI.
+
+| Project | What it shows |
+|---|---|
+| **[customer-voice-intelligence](https://github.com/liahs/customer-voice-intelligence)** | M.Sc. project. Sentiment classifiers that looked near-perfect in-domain fell to 45–64% accuracy on sarcastic, negated, implicit and Hinglish text. Also topic modelling and statistical analysis in a tested Python pipeline. |
+| **[spam](https://github.com/liahs/spam)** | SMS spam detection web app (Node.js, Naive Bayes). |
+
 ## ❯ experience
 
 - **Intermediate Mobile Developer, myBlueprint** (current) · work profile: [@shailenchhetri](https://github.com/shailenchhetri)
