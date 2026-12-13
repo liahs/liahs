@@ -4,12 +4,12 @@
 
 ## › research
 
-Interested in robust NLP for real-world, misleading and code-mixed text, scam and spam detection, and responsible AI.
+Interested in robust NLP for real-world, misleading and code-mixed text, scam and spam detection, efficient and low-carbon LLMs, and responsible AI.
 
 | Project | What it shows |
 |---|---|
-| **[customer-voice-intelligence](https://github.com/liahs/customer-voice-intelligence)** | M.Sc. project. Sentiment classifiers that looked near-perfect in-domain fell to 45–64% accuracy on sarcastic, negated, implicit and Hinglish text. Also topic modelling and statistical analysis in a tested Python pipeline. |
-| **[spam](https://github.com/liahs/spam)** | SMS spam detection web app (Node.js, Naive Bayes). |
+| **[customer-voice-intelligence](https://github.com/liahs/customer-voice-intelligence)** | M.Sc. project. Sentiment classifiers that looked near-perfect in-domain fell to 45–64% accuracy on sarcastic, negated, implicit and Hinglish text, and a published lexicon (VADER) reached only 0.47 macro-F1. Also topic modelling and statistical analysis in a tested Python pipeline. |
+| **[llm-quantization-carbon](https://github.com/liahs/llm-quantization-carbon)** | Independent research log. Does 4-/8-bit quantization of small LLMs (Qwen-1.5B, LLaMA-1B) save or cost carbon? Early single runs on a T4 GPU cut memory by about 60% but raised emissions; now rerunning with repeats (CodeCarbon). |
 
 ## › experience
 
