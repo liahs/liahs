@@ -20,6 +20,7 @@ Interested in robust NLP for real-world, misleading and code-mixed text, scam an
 
 | Project | What it is |
 |---|---|
+| **[LingoBridge](https://github.com/liahs/lingobridge)** | Live speech translation for Linux meetings, calls and videos, with captions and spoken translations from models that run locally. Written in Rust. Open source, early release. |
 | **[Couplay](https://couplay.sindielabs.dev/)** | A game-based dating app. Get to know people through quick games and match on values. |
 | **[Focus Delve](https://focusdelve.sindielabs.dev/)** | A free, offline focus timer where finishing a focus run clears the dungeon. No ads, no account. |
 | **[S-Indie Labs](https://sindielabs.dev/)** | A collection of my fun projects. |
